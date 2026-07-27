@@ -57,4 +57,18 @@ deepfake-detection/
 
 This project is being built in structured phases — from core deep learning fundamentals through model development, explainability, and deployment. Development is ongoing; see commit history for progress.
 
+## Progress
+
+- [x] Project setup & environment
+- [x] Neural network fundamentals (from scratch + PyTorch)
+- [x] CNN architecture experiments
+- [ ] DeepFake model training
+- [ ] Transfer learning & model comparison
+- [ ] Explainability (Grad-CAM)
+- [ ] Backend API
+- [ ] Frontend interface
+- [ ] Deployment
+
+## Author
+
 Built as a hands-on ML engineering project — from first-principles neural networks to a deployed, explainable AI application.
